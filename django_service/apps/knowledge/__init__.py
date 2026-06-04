@@ -1,0 +1,1 @@
+# django_service/apps/knowledge/__init__.py

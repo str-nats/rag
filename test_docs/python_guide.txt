@@ -1,0 +1,29 @@
+Python Development Guide
+
+1. Introduction
+Python is a high-level, interpreted programming language known for its simplicity and readability. It supports multiple programming paradigms including procedural, object-oriented, and functional programming.
+
+2. Installation
+To install Python, visit the official website at python.org and download the latest version for your operating system. Follow the installation wizard and make sure to check "Add Python to PATH" during installation.
+
+3. Virtual Environments
+Virtual environments are isolated Python environments that allow you to manage dependencies for different projects separately. Create a virtual environment using:
+  python -m venv myenv
+
+Activate the virtual environment:
+  - Windows: myenv\Scripts\activate
+  - Linux/Mac: source myenv/bin/activate
+
+4. Package Management
+pip is the package installer for Python. Install packages using:
+  pip install package_name
+
+Create a requirements.txt file to document dependencies:
+  pip freeze > requirements.txt
+
+5. Best Practices
+- Follow PEP 8 style guide for code formatting
+- Use meaningful variable and function names
+- Write docstrings for functions and classes
+- Keep functions small and focused
+- Use type hints for better code clarity

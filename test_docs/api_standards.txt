@@ -1,0 +1,50 @@
+API Development Standards
+
+1. RESTful API Design Principles
+- Use nouns for resource URLs (e.g., /users, /products)
+- Use HTTP methods appropriately (GET, POST, PUT, DELETE)
+- Use plural nouns for collections
+- Use proper HTTP status codes
+- Implement pagination for large collections
+
+2. Authentication and Authorization
+- Use JWT (JSON Web Tokens) for stateless authentication
+- Implement refresh token mechanism
+- Use HTTPS for all API endpoints
+- Implement rate limiting to prevent abuse
+
+3. Request and Response Format
+Request Body:
+{
+  "name": "John Doe",
+  "email": "john@example.com"
+}
+
+Response Format:
+{
+  "code": 200,
+  "message": "Success",
+  "data": {
+    "id": 1,
+    "name": "John Doe"
+  }
+}
+
+4. Error Handling
+Use standard HTTP status codes:
+- 200: Success
+- 201: Created
+- 400: Bad Request
+- 401: Unauthorized
+- 403: Forbidden
+- 404: Not Found
+- 500: Internal Server Error
+
+5. Versioning
+Include API version in URL: /api/v1/users
+Or use header: Accept-Version: v1
+
+6. Documentation
+Use OpenAPI/Swagger for API documentation
+Include examples for all endpoints
+Document all error responses

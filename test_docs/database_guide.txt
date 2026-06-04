@@ -1,0 +1,40 @@
+Database Design Guide
+
+1. Database Selection
+Choose the right database based on your needs:
+- Relational databases (MySQL, PostgreSQL): For structured data with complex relationships
+- NoSQL databases (MongoDB, Redis): For flexible schemas and high scalability
+- Vector databases (ChromaDB, Pinecone): For AI/ML applications and semantic search
+
+2. Naming Conventions
+- Use snake_case for table and column names
+- Use plural nouns for table names (users, products)
+- Use singular nouns for primary keys (id, user_id)
+- Prefix junction tables with both entity names (user_roles, order_items)
+
+3. Indexing Strategies
+- Create indexes on frequently queried columns
+- Use composite indexes for multi-column queries
+- Avoid over-indexing as it slows down writes
+- Monitor and optimize slow queries regularly
+
+4. Data Types
+Common data types:
+- INT: For integer values
+- VARCHAR(n): For variable-length strings
+- TEXT: For long text content
+- DATETIME: For date and time values
+- BOOLEAN: For true/false values
+- JSON: For flexible structured data
+
+5. Normalization
+Follow normalization rules to reduce data redundancy:
+- First Normal Form (1NF): Eliminate repeating groups
+- Second Normal Form (2NF): Eliminate partial dependencies
+- Third Normal Form (3NF): Eliminate transitive dependencies
+
+6. Backup and Recovery
+- Implement regular backup schedule
+- Test backup restoration process
+- Use replication for high availability
+- Document disaster recovery procedures
